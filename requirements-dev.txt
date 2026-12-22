@@ -260,7 +260,7 @@ msgpack==1.2.1
     # via cachecontrol
 msrest==0.7.1
     # via azure-mgmt-storage
-multidict==6.7.1
+multidict==6.9.1
     # via
     #   aiohttp
     #   yarl
