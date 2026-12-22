@@ -95,7 +95,7 @@ cpg-utils==5.7.0
     #   analysis-runner
     #   cpg-flow
     #   metamist
-cryptography==46.0.6
+cryptography==50.0.0
     # via
     #   azure-identity
     #   azure-storage-blob
