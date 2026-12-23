@@ -302,7 +302,7 @@ pexpect==4.9.0
     # via ipython
 pillow==12.2.0
     # via bokeh
-pip==26.0.1
+pip==26.2
     # via
     #   pip-api
     #   pip-tools
