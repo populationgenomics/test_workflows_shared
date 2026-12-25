@@ -167,7 +167,7 @@ googleapis-common-protos==1.75.0
     #   grpcio-status
 gql==4.0.0
     # via metamist
-graphql-core==3.2.11
+graphql-core==3.2.12
     # via gql
 grpc-google-iam-v1==0.14.4
     # via
