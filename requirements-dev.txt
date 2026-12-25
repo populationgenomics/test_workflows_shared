@@ -428,7 +428,7 @@ s3transfer==0.19.1
     # via boto3
 scipy==1.17.0
     # via hail
-setuptools==82.0.1
+setuptools==84.1.0
     # via pip-tools
 shellingham==1.5.4
     # via typer
